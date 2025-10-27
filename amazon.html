@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- <link rel="stylesheet" href="stylesheet.css"> -->
+    <style>*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border:border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+  background-image: url(amazon_logo.png);
+    height: 50px;
+    width: 100%;
+    background-size: cover;
+}
+.border{
+    border: 2px solid transparent;
+
+}
+.border:hover{
+    border:1.5px solid white;
+}
+/* box 2 */
+
+.address-1{
+font-size: 0.8rem;
+margin-left:15px ;
+color: #cccccc;
+
+
+}
+.address-2{
+font-size: 1rem;
+margin-left: 3px;
+
+
+}
+.add-icon{
+display: flex;
+}
+
+/* box3 */
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+}
+.nav-search:hover{
+    border: 3px solid #febd68;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius:4px;
+    border-bottom-left-radius:4px;
+border: none;
+
+
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color: #febd68;
+    border-top-right-radius:4px ;
+    border-top-right-radius:4px ;
+    color: #0f1111;
+    
+}
+/* box4 */
+
+span{
+    font-size: 0.8rem;
+
+}
+.nav-sec{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+/* box 2 */
+.nav-cart i{
+font-size: 30px;
+
+
+}
+.nav-cart{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.panel{
+    background-color: #222f3d;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    gap: 150px;
+}
+.panel-option{
+    display: flex;
+gap: 45px;
+
+
+}
+/* hero section */
+.hero-section{
+    background-image: url(hero_image.jpg);
+height: 380px;
+display: flex;
+background-size:cover ;
+justify-content: center;
+align-items: flex-end;
+}
+
+
+.hero-msg{
+    background-color: white;
+    height: 40px;
+    display: flex;
+    color: #0f1111;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    width: 80%;
+    margin-bottom: 25px;
+}
+.hero-msg a{
+    color: #007185;
+}
+.shop-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color: #e2e7e6;
+  padding: 20px;
+  gap: 25px; /* adds nice gap between boxes */
+}
+
+.box {
+  background-color: white;
+  width: 29%; /* slightly wider */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+.box-img {
+  height: 230px; 
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 15px 0;
+}
+
+.box-content h2 {
+  font-size: 18px;
+}
+
+.box-content p {
+  color: #007185;
+  font-weight: 500;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="navbar">
+        <div class="nav-logo border"><div class="logo"></div></div>
+
+        <div class="address border">
+            <p class="address-1">Deliver</p>
+            <div class="add-icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="address-2">India</p>
+            </div>
+        </div>
+
+        <div class="nav-search">
+            <select class="search-select">
+                <option>All</option>
+            <option value=" Alexa skills"> Alexa Skills </option>
+            <option value=" Amazon device"> Amazon device</option>
+            <option value=" Amazon Fresh"> Amazon fresh</option>
+            <option value=" Amazon Fresh Meat"> Amazon Fresh Meat </option>
+            <option value=" baby"> Baby </option>
+            <option value=" beauty"> Beauty </option>
+            <option value=" appliances"> Appliances </option>
+            <option value=" toys and games">Toys and games</option> 
+            <option value=" Car and motorbike"> Car and Motorbike</option>
+            <option value="books">Books</option>
+            
+            
+            </select>
+            <input placeholder="Search Amazon" class="search-input">
+            <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        </div>
+
+        <div class="nav-signin border">
+            <p><span>Hello, sign in</span></p>
+            <p class="nav-sec">Account & Lists</p>
+        </div>
+
+        <div class="nav-return border">
+            <p><span>Return</span></p>
+            <p class="nav-sec">& Orders</p>
+        </div>
+
+        <div class="nav-cart border">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="panel-all"><i class="fa-solid fa-bars"></i> All</div>
+        <div class="panel-option">
+            <p>Amazon Pay</p><p>MX Player</p><p>Sell</p><p>Buy Again</p>
+            <p>Gift Cards</p><p>Browsing History</p><p>Kindle eBooks</p>
+            <p>Lavi's Amazon.in</p><p>Today's Deals</p><p>AmazonBasics</p>
+            <p>Customer Service</p>
+        </div>
+    </div>
+</header>
+
+<div class="hero-section">
+    <div class="hero-msg">
+        <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.
+        <a href="#">Click here to go to amazon.in</a></p>
+    </div>
+</div>
+
+<div class="shop-section">
+    <div class="box">
+        <div class="box-content">
+            <h2>Health & Personal Care</h2>
+            <div class="box-img" style="background-image:url('box1_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Toothpaste & Toothbrush</h2>
+            <div class="box-img" style="background-image:url('box2_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Home Decoration</h2>
+            <div class="box-img" style="background-image:url('box3_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Electronic Items</h2>
+            <div class="box-img" style="background-image:url('box4_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Cosmetics</h2>
+            <div class="box-img" style="background-image:url('box5_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Pet Care Items</h2>
+            <div class="box-img" style="background-image:url('box6_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Toys and Stationery</h2>
+            <div class="box-img" style="background-image:url('box7_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-content">
+            <h2>Clothing</h2>
+            <div class="box-img" style="background-image:url('box8_image.jpg');"></div>
+            <p>See more</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
